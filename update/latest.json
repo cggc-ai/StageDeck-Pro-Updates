@@ -1,0 +1,9 @@
+{
+  "version": "2026.12.28.1",
+  "releasedAt": "2026-12-27T17:13:22.472Z",
+  "notes": "首个在线更新基线版：无缝预案切出、静默退出保存（明确保存路径与存档目录直达）、NDI 局域网传屏与远程键鼠控制、PPT 放映自动让位、长名称跑马灯、设置内手动检查在线更新",
+  "asset": "StageDeck-Update-v2026.12.28.1.zip",
+  "size": 640742,
+  "sha256": "278c8a54f0237be19c91033d2372bece99818278e1ee4a268cbd3b503275138c",
+  "downloadUrl": "https://github.com/cggc-ai/StageDeck-Pro-Updates/releases/download/v2026.12.28.1/StageDeck-Update-v2026.12.28.1.zip"
+}
