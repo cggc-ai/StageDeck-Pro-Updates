@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.28.1",
-  "releasedAt": "2026-12-27T17:13:22.472Z",
-  "notes": "首个在线更新基线版：无缝预案切出、静默退出保存（明确保存路径与存档目录直达）、NDI 局域网传屏与远程键鼠控制、PPT 放映自动让位、长名称跑马灯、设置内手动检查在线更新",
-  "asset": "StageDeck-Update-v2026.12.28.1.zip",
-  "size": 640742,
-  "sha256": "278c8a54f0237be19c91033d2372bece99818278e1ee4a268cbd3b503275138c",
-  "downloadUrl": "https://github.com/cggc-ai/StageDeck-Pro-Updates/releases/download/v2026.12.28.1/StageDeck-Update-v2026.12.28.1.zip"
+  "version": "2026.12.28.2",
+  "releasedAt": "2026-12-28T05:11:36.481Z",
+  "notes": "1. 全面重构暗黑工作室视觉风格（去除杂乱 Emoji 与生硬边框，重构项目管理/更新/快捷键弹窗布局）\\n2. 演出项目默认保存至软件目录以外的独立文件夹（文档\\StageDeck Projects），支持在项目管理与退出弹窗随时更改位置，严禁污染软件本体目录\\n3. 优化退出保存弹窗高 DPI 显示适配，彻底修复按钮与文字裁切",
+  "asset": "StageDeck-Update-v2026.12.28.2.zip",
+  "size": 649094,
+  "sha256": "348ab25057318e702d6a3a926cbed11ca5f44e25dffcdfe363a8cec067f7033f",
+  "downloadUrl": "https://github.com/cggc-ai/StageDeck-Pro-Updates/releases/download/v2026.12.28.2/StageDeck-Update-v2026.12.28.2.zip"
 }
