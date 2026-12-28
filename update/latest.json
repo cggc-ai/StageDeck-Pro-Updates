@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.28.3",
-  "releasedAt": "2026-12-28T05:45:40.331Z",
-  "notes": "1. 修复时间码误触：时间源选「跟随大屏视频 / A 轨音频」时新增「绑定触发素材」，仅播放指定素材时走码触发，点其他素材绝不再误出 A 轨音频，切离绑定视频时自动停止其带出的 A 轨\\n2. 修复保存预案时误把已暂停/停止的残余 A 轨音频绑进预案的问题，并在预案「转场」菜单支持一键解除旧预案绑定的 A 轨音频\\n3. 修复预案设置「自动切下一预案」被时间码抢切、修改后未即时生效及自动切换后「输出中」标记未同步的问题",
-  "asset": "StageDeck-Update-v2026.12.28.3.zip",
-  "size": 652101,
-  "sha256": "717f38230e46d54457c971e1e1092fd8a8a21ca3bf802e5669291f7895b54c7c",
-  "downloadUrl": "https://github.com/cggc-ai/StageDeck-Pro-Updates/releases/download/v2026.12.28.3/StageDeck-Update-v2026.12.28.3.zip"
+  "version": "2026.12.28.4",
+  "releasedAt": "2026-12-28T06:09:46.932Z",
+  "notes": "1. 全面重构底部预案卡片视觉：去除旧虚线与挤爆裁切的 7 按钮，改为 50/50 磨砂双主键（进 PGM / 进 PVW）+ 右上角极简图标（转场规则 / 更多操作）+ 卡片完整右键菜单，清除无意义的突兀黄点\\n2. 全面重构转场与播完规则浮层：6 种转场改为整齐 3×2 等宽网格（消除孤立换行按钮），全站替换为对齐的单色线性 SVG 图标与勾选标记",
+  "asset": "StageDeck-Update-v2026.12.28.4.zip",
+  "size": 656109,
+  "sha256": "6c3dc149bad872df397c64979a0a77e5b6cf263aa807f33b4810a0c0751f541c",
+  "downloadUrl": "https://github.com/cggc-ai/StageDeck-Pro-Updates/releases/download/v2026.12.28.4/StageDeck-Update-v2026.12.28.4.zip"
 }
