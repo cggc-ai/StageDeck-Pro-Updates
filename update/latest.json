@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.28.2",
-  "releasedAt": "2026-12-28T05:11:36.481Z",
-  "notes": "1. 全面重构暗黑工作室视觉风格（去除杂乱 Emoji 与生硬边框，重构项目管理/更新/快捷键弹窗布局）\\n2. 演出项目默认保存至软件目录以外的独立文件夹（文档\\StageDeck Projects），支持在项目管理与退出弹窗随时更改位置，严禁污染软件本体目录\\n3. 优化退出保存弹窗高 DPI 显示适配，彻底修复按钮与文字裁切",
-  "asset": "StageDeck-Update-v2026.12.28.2.zip",
-  "size": 649094,
-  "sha256": "348ab25057318e702d6a3a926cbed11ca5f44e25dffcdfe363a8cec067f7033f",
-  "downloadUrl": "https://github.com/cggc-ai/StageDeck-Pro-Updates/releases/download/v2026.12.28.2/StageDeck-Update-v2026.12.28.2.zip"
+  "version": "2026.12.28.3",
+  "releasedAt": "2026-12-28T05:45:40.331Z",
+  "notes": "1. 修复时间码误触：时间源选「跟随大屏视频 / A 轨音频」时新增「绑定触发素材」，仅播放指定素材时走码触发，点其他素材绝不再误出 A 轨音频，切离绑定视频时自动停止其带出的 A 轨\\n2. 修复保存预案时误把已暂停/停止的残余 A 轨音频绑进预案的问题，并在预案「转场」菜单支持一键解除旧预案绑定的 A 轨音频\\n3. 修复预案设置「自动切下一预案」被时间码抢切、修改后未即时生效及自动切换后「输出中」标记未同步的问题",
+  "asset": "StageDeck-Update-v2026.12.28.3.zip",
+  "size": 652101,
+  "sha256": "717f38230e46d54457c971e1e1092fd8a8a21ca3bf802e5669291f7895b54c7c",
+  "downloadUrl": "https://github.com/cggc-ai/StageDeck-Pro-Updates/releases/download/v2026.12.28.3/StageDeck-Update-v2026.12.28.3.zip"
 }
